@@ -6,7 +6,7 @@ With Ghostice you can automate any WinForms Application with no source code requ
 
 Ghostice project follows the design of the well respected WebDriver project. 
 
-Read on for the full story or look at SetupGuide.
+Read on for the full story or look at [[Setup Guide|Setup Guide]].
 
 It was born partly out of the frustration with being stuck with only commercial toolsets that inspired the original Selenium project. The actual approach similar in thinking rather than automate from the outside with automate from within.
 
